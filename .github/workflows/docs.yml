@@ -44,7 +44,7 @@ jobs:
       - name: Check the published file tree and internal links
         run: python tools/check_docs_site.py docs/_build/pages --base-url '${{ steps.pages.outputs.base_url }}/'
       - name: Upload the built site
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: docs/_build/pages
           include-hidden-files: true
